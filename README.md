@@ -8,7 +8,7 @@ A cinematic, monochrome, Apple-inspired portfolio homepage built with **React + 
 - Vite 5
 - Framer Motion (animations)
 - React Icons (Feather set)
-- CSS3 (custom — no UI library)
+- CSS3 (custom — no UI library)   
 
 ## Getting Started
 
